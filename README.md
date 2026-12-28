@@ -1,4 +1,4 @@
-# Bash Operations Reference
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="Bash operations reference. Scripts for backups, restores, migrations, cloud costs and security checks, written as reusable templates."/></p>
 
 ![Bash scripting banner](./bashImg.jpg)
 
@@ -6,7 +6,7 @@ A curated collection of Bash examples for database backup and transfer, Azure
 and AWS operations, security checks, Docker entrypoints, and small repository
 utilities.
 
-## Publishing and privacy
+## <img src="./.github/assets/icon-security.svg" width="30" align="top" alt=""/> Publishing and privacy
 
 The scripts are templates, not a ready-to-run configuration for a particular
 cloud account. Account IDs, domains, hosts, database names, usernames, resource
@@ -28,7 +28,7 @@ Before publishing or running a script:
 The `.gitignore` excludes common secrets, database dumps, and generated reports.
 It is a safety net, not a substitute for reviewing `git status` before pushing.
 
-## Contents
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Contents
 
 | Folder | Purpose |
 | --- | --- |
@@ -43,7 +43,7 @@ It is a safety net, not a substitute for reviewing `git status` before pushing.
 | [08-knowledge-base](./08-knowledge-base/) | Resumable chunked backup upload |
 | [09-utilities](./09-utilities/) | Syntax check, file organization, review, and deletion helpers |
 
-## Shell syntax check
+## <img src="./.github/assets/icon-test.svg" width="30" align="top" alt=""/> Shell syntax check
 
 On a Bash-capable system, run:
 
